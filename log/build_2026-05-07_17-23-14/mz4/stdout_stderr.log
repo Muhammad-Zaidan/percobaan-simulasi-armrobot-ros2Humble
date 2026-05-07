@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing mz4.egg-info/PKG-INFO
+writing dependency_links to mz4.egg-info/dependency_links.txt
+writing entry points to mz4.egg-info/entry_points.txt
+writing requirements to mz4.egg-info/requires.txt
+writing top-level names to mz4.egg-info/top_level.txt
+reading manifest file 'mz4.egg-info/SOURCES.txt'
+writing manifest file 'mz4.egg-info/SOURCES.txt'
+running build_ext
+Creating /ros_dir/assembly/install/mz4/lib/python3.10/site-packages/mz4.egg-link (link to .)
+Installing simple_parameter script to /ros_dir/assembly/install/mz4/lib/mz4
+Installing simple_publisher script to /ros_dir/assembly/install/mz4/lib/mz4
+Installing simple_subscriber script to /ros_dir/assembly/install/mz4/lib/mz4
+
+Installed /ros_dir/assembly/build/mz4
+running symlink_data

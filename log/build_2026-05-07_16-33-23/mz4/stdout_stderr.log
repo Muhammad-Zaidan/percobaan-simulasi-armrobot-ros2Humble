@@ -1,0 +1,31 @@
+running egg_info
+creating ../../build/mz4/mz4.egg-info
+writing ../../build/mz4/mz4.egg-info/PKG-INFO
+writing dependency_links to ../../build/mz4/mz4.egg-info/dependency_links.txt
+writing entry points to ../../build/mz4/mz4.egg-info/entry_points.txt
+writing requirements to ../../build/mz4/mz4.egg-info/requires.txt
+writing top-level names to ../../build/mz4/mz4.egg-info/top_level.txt
+writing manifest file '../../build/mz4/mz4.egg-info/SOURCES.txt'
+reading manifest file '../../build/mz4/mz4.egg-info/SOURCES.txt'
+writing manifest file '../../build/mz4/mz4.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /ros_dir/assembly/build/mz4/build
+creating /ros_dir/assembly/build/mz4/build/lib
+creating /ros_dir/assembly/build/mz4/build/lib/mz4
+copying mz4/__init__.py -> /ros_dir/assembly/build/mz4/build/lib/mz4
+running install
+running install_lib
+creating /ros_dir/assembly/install/mz4/lib/python3.10/site-packages/mz4
+copying /ros_dir/assembly/build/mz4/build/lib/mz4/__init__.py -> /ros_dir/assembly/install/mz4/lib/python3.10/site-packages/mz4
+byte-compiling /ros_dir/assembly/install/mz4/lib/python3.10/site-packages/mz4/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /ros_dir/assembly/install/mz4/share/ament_index
+creating /ros_dir/assembly/install/mz4/share/ament_index/resource_index
+creating /ros_dir/assembly/install/mz4/share/ament_index/resource_index/packages
+copying resource/mz4 -> /ros_dir/assembly/install/mz4/share/ament_index/resource_index/packages
+copying package.xml -> /ros_dir/assembly/install/mz4/share/mz4
+running install_egg_info
+Copying ../../build/mz4/mz4.egg-info to /ros_dir/assembly/install/mz4/lib/python3.10/site-packages/mz4-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/ros_dir/assembly/build/mz4/install.log'

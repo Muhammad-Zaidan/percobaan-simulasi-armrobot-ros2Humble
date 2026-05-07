@@ -1,0 +1,39 @@
+[0.368s] Invoking command in '/ros_dir/assembly/build/mz4': PYTHONPATH=/ros_dir/assembly/build/mz4/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ros_dir/assembly/install/mz4/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /ros_dir/assembly/build/mz4/build --no-deps symlink_data
+[0.516s] running develop
+[0.592s] running egg_info
+[0.592s] writing mz4.egg-info/PKG-INFO
+[0.592s] writing dependency_links to mz4.egg-info/dependency_links.txt
+[0.592s] writing entry points to mz4.egg-info/entry_points.txt
+[0.593s] writing requirements to mz4.egg-info/requires.txt
+[0.593s] writing top-level names to mz4.egg-info/top_level.txt
+[0.594s] reading manifest file 'mz4.egg-info/SOURCES.txt'
+[0.594s] writing manifest file 'mz4.egg-info/SOURCES.txt'
+[0.595s] running build_ext
+[0.595s] Creating /ros_dir/assembly/install/mz4/lib/python3.10/site-packages/mz4.egg-link (link to .)
+[0.595s] Installing simple_parameter script to /ros_dir/assembly/install/mz4/lib/mz4
+[0.596s] Installing simple_publisher script to /ros_dir/assembly/install/mz4/lib/mz4
+[0.596s] Installing simple_subscriber script to /ros_dir/assembly/install/mz4/lib/mz4
+[0.596s] 
+[0.596s] Installed /ros_dir/assembly/build/mz4
+[0.596s] running symlink_data
+[0.596s] creating /ros_dir/assembly/install/mz4/share/mz4/launch
+[0.596s] symbolically linking /ros_dir/assembly/build/mz4/launch/display.launch.py -> /ros_dir/assembly/install/mz4/share/mz4/launch
+[0.596s] creating /ros_dir/assembly/install/mz4/share/mz4/urdf
+[0.596s] symbolically linking /ros_dir/assembly/build/mz4/urdf/armrobot.urdf.xacro -> /ros_dir/assembly/install/mz4/share/mz4/urdf
+[0.596s] creating /ros_dir/assembly/install/mz4/share/mz4/meshes
+[0.597s] symbolically linking /ros_dir/assembly/build/mz4/meshes/basement.STL -> /ros_dir/assembly/install/mz4/share/mz4/meshes
+[0.597s] symbolically linking /ros_dir/assembly/build/mz4/meshes/base_plate.STL -> /ros_dir/assembly/install/mz4/share/mz4/meshes
+[0.597s] symbolically linking /ros_dir/assembly/build/mz4/meshes/claw_support.STL -> /ros_dir/assembly/install/mz4/share/mz4/meshes
+[0.597s] symbolically linking /ros_dir/assembly/build/mz4/meshes/forward_drive_arm.STL -> /ros_dir/assembly/install/mz4/share/mz4/meshes
+[0.597s] symbolically linking /ros_dir/assembly/build/mz4/meshes/horizontal_arm.STL -> /ros_dir/assembly/install/mz4/share/mz4/meshes
+[0.597s] symbolically linking /ros_dir/assembly/build/mz4/meshes/left_finger.STL -> /ros_dir/assembly/install/mz4/share/mz4/meshes
+[0.597s] symbolically linking /ros_dir/assembly/build/mz4/meshes/link.STL -> /ros_dir/assembly/install/mz4/share/mz4/meshes
+[0.597s] symbolically linking /ros_dir/assembly/build/mz4/meshes/plate.STL -> /ros_dir/assembly/install/mz4/share/mz4/meshes
+[0.597s] symbolically linking /ros_dir/assembly/build/mz4/meshes/right_finger.STL -> /ros_dir/assembly/install/mz4/share/mz4/meshes
+[0.597s] symbolically linking /ros_dir/assembly/build/mz4/meshes/round_plate.STL -> /ros_dir/assembly/install/mz4/share/mz4/meshes
+[0.597s] symbolically linking /ros_dir/assembly/build/mz4/meshes/servo_plate.STL -> /ros_dir/assembly/install/mz4/share/mz4/meshes
+[0.597s] symbolically linking /ros_dir/assembly/build/mz4/meshes/triangular_link.STL -> /ros_dir/assembly/install/mz4/share/mz4/meshes
+[0.597s] symbolically linking /ros_dir/assembly/build/mz4/meshes/vertical_drive_arm.STL -> /ros_dir/assembly/install/mz4/share/mz4/meshes
+[0.597s] creating /ros_dir/assembly/install/mz4/share/mz4/rviz
+[0.598s] symbolically linking /ros_dir/assembly/build/mz4/rviz/display.rviz -> /ros_dir/assembly/install/mz4/share/mz4/rviz
+[0.617s] Invoked command in '/ros_dir/assembly/build/mz4' returned '0': PYTHONPATH=/ros_dir/assembly/build/mz4/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ros_dir/assembly/install/mz4/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /ros_dir/assembly/build/mz4/build --no-deps symlink_data

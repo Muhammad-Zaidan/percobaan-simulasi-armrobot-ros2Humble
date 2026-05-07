@@ -1,0 +1,19 @@
+[0.380s] Invoking command in '/ros_dir/assembly/build/mz4': PYTHONPATH=/ros_dir/assembly/build/mz4/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ros_dir/assembly/install/mz4/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /ros_dir/assembly/build/mz4/build --no-deps symlink_data
+[0.531s] running develop
+[0.595s] running egg_info
+[0.596s] writing mz4.egg-info/PKG-INFO
+[0.596s] writing dependency_links to mz4.egg-info/dependency_links.txt
+[0.596s] writing entry points to mz4.egg-info/entry_points.txt
+[0.596s] writing requirements to mz4.egg-info/requires.txt
+[0.596s] writing top-level names to mz4.egg-info/top_level.txt
+[0.597s] reading manifest file 'mz4.egg-info/SOURCES.txt'
+[0.597s] writing manifest file 'mz4.egg-info/SOURCES.txt'
+[0.598s] running build_ext
+[0.598s] Creating /ros_dir/assembly/install/mz4/lib/python3.10/site-packages/mz4.egg-link (link to .)
+[0.599s] Installing simple_parameter script to /ros_dir/assembly/install/mz4/lib/mz4
+[0.599s] Installing simple_publisher script to /ros_dir/assembly/install/mz4/lib/mz4
+[0.599s] Installing simple_subscriber script to /ros_dir/assembly/install/mz4/lib/mz4
+[0.599s] 
+[0.599s] Installed /ros_dir/assembly/build/mz4
+[0.599s] running symlink_data
+[0.618s] Invoked command in '/ros_dir/assembly/build/mz4' returned '0': PYTHONPATH=/ros_dir/assembly/build/mz4/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ros_dir/assembly/install/mz4/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /ros_dir/assembly/build/mz4/build --no-deps symlink_data

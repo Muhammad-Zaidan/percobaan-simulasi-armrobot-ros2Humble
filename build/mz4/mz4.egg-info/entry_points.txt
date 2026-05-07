@@ -1,0 +1,5 @@
+[console_scripts]
+simple_parameter = mz4.simple_parameter:main
+simple_publisher = mz4.simple_publisher:main
+simple_subscriber = mz4.simple_subscriber:main
+

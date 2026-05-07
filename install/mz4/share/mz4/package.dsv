@@ -1,0 +1,9 @@
+source;share/mz4/hook/pythonpath.ps1
+source;share/mz4/hook/pythonpath.dsv
+source;share/mz4/hook/pythonpath.sh
+source;share/mz4/hook/ament_prefix_path.ps1
+source;share/mz4/hook/ament_prefix_path.dsv
+source;share/mz4/hook/ament_prefix_path.sh
+source;../../build/mz4/share/mz4/hook/pythonpath_develop.ps1
+source;../../build/mz4/share/mz4/hook/pythonpath_develop.dsv
+source;../../build/mz4/share/mz4/hook/pythonpath_develop.sh
